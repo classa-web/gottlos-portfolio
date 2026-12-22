@@ -1,0 +1,48 @@
+
+:root {
+    --columns: 5;
+    --rows: 4;
+    --margin: 24px;
+    --gutter: 10px;
+    --grid-color: #b5b5b5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #ffffff;
+    color: #111111;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), 1fr);
+    grid-template-rows: repeat(var(--rows), 1fr);
+
+    gap: var(--gutter);
+    padding: var(--margin);
+
+    width: 100%;
+    height: 100dvh;
+    position: relative;
+}
+
+.field {
+    border: 1px solid var(--grid-color);
+}
+
+.brand {
+    position: absolute;
+    top: var(--margin);
+    left: var(--margin);
+
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    line-height: 1;
+}
